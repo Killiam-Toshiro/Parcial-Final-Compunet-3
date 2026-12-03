@@ -22,7 +22,9 @@ export async function getProgram(id: string) {
     const { data } = await api.get<Program>(`/program/${encodeURIComponent(id)}`);
     return data;
   } catch (error) {
-    if (error instanceof ApiError && error.status === 404) return null;
+    if (error instanceof ApiError && (error.status === 400 || error.status === 404)) {
+      return null;
+    }
     throw error;
   }
 }
