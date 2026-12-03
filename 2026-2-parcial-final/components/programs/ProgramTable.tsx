@@ -2,10 +2,6 @@ import Link from "next/link";
 import { Program } from "@/interfaces/program.interface";
 
 // TODO Reto 1: tabla con name (link al detalle), code y credits
-export const ProgramTable2 = () => {
-  return <p>Pendiente</p>
-}
-
 export const ProgramTable = ({ programs }: { programs: Program[] }) => {
   return (
     <div className="overflow-x-auto">
@@ -22,7 +18,7 @@ export const ProgramTable = ({ programs }: { programs: Program[] }) => {
             <tr key={program.id} className="border-b border-slate-200 bg-white">
               <td className="p-3">
                 <Link
-                  href={`/clubs/${program.id}`}
+                  href={`/programs/${program.id}`}
                   className="font-medium text-blue-600 hover:underline"
                 >
                   {program.name}

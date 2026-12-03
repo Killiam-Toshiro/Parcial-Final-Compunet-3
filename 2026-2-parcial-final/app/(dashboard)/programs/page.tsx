@@ -19,7 +19,7 @@ export default function ProgramsPage({ searchParams }: PageProps<"/programs">) {
     <Section id="programs" title="Programs">
       <Suspense>
         <SearchInput
-          placeholder="Busca por nombre o descripcion"
+          placeholder="Busca por nombre o codigo"
           label="Search programs"
         />
       </Suspense>
