@@ -5,6 +5,8 @@ import { Paginator } from "@/components/Paginator";
 import { paginate } from "@/lib/student-list";
 import { ProgramTable } from '@/components/programs/ProgramTable';
 import { getPrograms } from '@/lib/program-api';
+import { filterPrograms } from "@/lib/program-list";
+
 
 
 // TODO Reto 1: lista de programas con busqueda (?q=) y paginacion (?page=)
@@ -30,7 +32,7 @@ export default function ProgramsPage({ searchParams }: PageProps<"/programs">) {
   );
 }
 
-async function ClubResults({
+async function ProgramResults({
   searchParams,
 }: Pick<PageProps<"/programs">, "searchParams">) {
   const { q, page } = await searchParams;
